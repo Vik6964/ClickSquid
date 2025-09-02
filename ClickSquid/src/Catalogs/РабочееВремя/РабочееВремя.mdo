@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="811a3293-f6ae-4f5c-8b40-e028b27d531b">
+  <producedTypes>
+    <objectType typeId="c081f306-ecf9-40c1-afea-da3e5eb92be7" valueTypeId="7ac453c9-e580-44d8-a555-3e6af4e05c1a"/>
+    <refType typeId="e5f63fc5-090b-403d-93e9-7815ec60b948" valueTypeId="ab3a6c57-8b62-411d-ad62-f3a2d2c17dc8"/>
+    <selectionType typeId="4297e2d5-b604-4ef9-98c5-a11116766e56" valueTypeId="2d4c6a97-ed97-4137-8e4c-3351970f2488"/>
+    <listType typeId="46e5c355-4d79-412c-8762-6bce2f9cbd71" valueTypeId="ad566179-3c78-4609-83aa-4c866aa41082"/>
+    <managerType typeId="d114fa65-e8fc-496f-9d2c-3885f7cc684c" valueTypeId="4d237f0d-3686-4deb-ba9f-a0666428b76f"/>
+  </producedTypes>
+  <name>РабочееВремя</name>
+  <synonym>
+    <key>ru</key>
+    <value>Рабочее время</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.РабочееВремя.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.РабочееВремя.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <predefined>
+    <items id="6b68b6fe-5ce5-4f19-8975-0ee0999870fa">
+      <name>Суббота</name>
+      <description>A</description>
+      <code xsi:type="core:StringValue">
+        <value>000000002</value>
+      </code>
+    </items>
+    <items id="40b07b0a-bd3e-49e8-9ed0-860024420544">
+      <name>Будни</name>
+      <description>MTWHF</description>
+      <code xsi:type="core:StringValue">
+        <value>000000001</value>
+      </code>
+    </items>
+    <items id="c2b596f1-fed8-405a-bb79-659c005c3008">
+      <name>Воскресение</name>
+      <description>S</description>
+      <code xsi:type="core:StringValue">
+        <value>000000003</value>
+      </code>
+    </items>
+  </predefined>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <defaultObjectForm>Catalog.РабочееВремя.Form.ФормаЭлемента</defaultObjectForm>
+  <defaultListForm>Catalog.РабочееВремя.Form.ФормаСписка</defaultListForm>
+  <attributes uuid="c73e02fc-a2af-4305-82f6-b476989baebe">
+    <name>Активно</name>
+    <synonym>
+      <key>ru</key>
+      <value>Активно</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="1ba37b75-3cfd-488c-826a-8399fae8bc71">
+    <name>ВремяС</name>
+    <synonym>
+      <key>ru</key>
+      <value>Время С</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>2</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:StringValue">
+      <value>0</value>
+    </minValue>
+    <maxValue xsi:type="core:StringValue">
+      <value>23</value>
+    </maxValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="455ca1d3-b228-4021-8a56-a113d409c5ff">
+    <name>ВремяПо</name>
+    <synonym>
+      <key>ru</key>
+      <value>Время по</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>2</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:StringValue">
+      <value>0</value>
+    </minValue>
+    <maxValue xsi:type="core:StringValue">
+      <value>23</value>
+    </maxValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <forms uuid="d7f9c0d4-0825-4ad2-b8dc-94cb5252da9c">
+    <name>ФормаЭлемента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма элемента</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="977344b4-f300-4e62-a364-3bff16c18974">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:Catalog>

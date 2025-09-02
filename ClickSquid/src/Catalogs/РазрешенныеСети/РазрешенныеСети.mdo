@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="12e6c595-4dfb-44ae-a27c-da2d4336bca8">
+  <producedTypes>
+    <objectType typeId="e8eef8ad-b084-4a36-bcc1-fd6c7f955dd0" valueTypeId="523744d0-d298-4913-bb83-f949c1d9831e"/>
+    <refType typeId="035b5aa9-d724-4c6a-bf69-8ca9251a6ecd" valueTypeId="5a17578a-7ff2-4748-87d2-a78594513d1e"/>
+    <selectionType typeId="5c369a12-b857-4eb9-a599-3d59c834f7c0" valueTypeId="71a9fd4c-f9e6-4e05-9f88-563283b12b50"/>
+    <listType typeId="8a668a09-7153-4824-847e-778107e6bd61" valueTypeId="117d07cd-7099-446d-8d9a-5b50aad6d692"/>
+    <managerType typeId="0b09e4c8-cf5b-481f-ad8c-f0c676210456" valueTypeId="f1b34c93-1fd7-40da-a834-ebadca5590ad"/>
+  </producedTypes>
+  <name>РазрешенныеСети</name>
+  <synonym>
+    <key>ru</key>
+    <value>Разрешенные локальные сети</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.РазрешенныеСети.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.РазрешенныеСети.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>50</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <defaultObjectForm>Catalog.РазрешенныеСети.Form.ФормаЭлемента</defaultObjectForm>
+  <defaultListForm>Catalog.РазрешенныеСети.Form.ФормаСписка</defaultListForm>
+  <attributes uuid="7689d21e-8a8e-4cd0-abdb-24bada43ef11">
+    <name>Конфигурация</name>
+    <synonym>
+      <key>ru</key>
+      <value>Конфигурация</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>18</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fillValue xsi:type="core:StringValue">
+      <value></value>
+    </fillValue>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <forms uuid="89d63dac-316c-4553-a8bd-62f7522389ce">
+    <name>ФормаЭлемента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма элемента</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="d1e0800f-0b98-4520-9768-bd5ccb4b6c85">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:Catalog>

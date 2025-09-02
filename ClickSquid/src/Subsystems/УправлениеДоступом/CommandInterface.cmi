@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cmi:CommandInterface xmlns:cmi="http://g5.1c.ru/v8/dt/cmi">
+  <commandsOrder>
+    <orderFragments>
+      <group>NavigationPanelOrdinary</group>
+      <commands>Catalog.Отделы.StandardCommand.OpenList</commands>
+      <commands>Catalog.Пользователи.StandardCommand.OpenList</commands>
+      <commands>Catalog.ПользователиБезОграничений.StandardCommand.OpenList</commands>
+      <commands>Catalog.РабочееВремя.StandardCommand.OpenList</commands>
+      <commands>Catalog.РазрешенныеСети.StandardCommand.OpenList</commands>
+      <commands>Catalog.ЧерныйСписокIP.StandardCommand.OpenList</commands>
+      <commands>Catalog.ЧерныйСписокДомены.StandardCommand.OpenList</commands>
+      <commands>Catalog.БелыйСписокДомены.StandardCommand.OpenList</commands>
+    </orderFragments>
+  </commandsOrder>
+</cmi:CommandInterface>

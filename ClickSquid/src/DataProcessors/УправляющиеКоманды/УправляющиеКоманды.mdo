@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="16567019-6c0a-49b1-86bb-705d166e82a9">
+  <producedTypes>
+    <objectType typeId="42ad5492-b3d8-4db8-a5ac-a65d69aa723f" valueTypeId="04b45605-581c-44ca-bab9-5b20f12c52d7"/>
+    <managerType typeId="8570e46c-78b0-4071-8e78-e5f4eb51243e" valueTypeId="1a1fa9cf-ac1d-4091-8750-58d014e0e238"/>
+  </producedTypes>
+  <name>УправляющиеКоманды</name>
+  <synonym>
+    <key>ru</key>
+    <value>Управляющие команды</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>DataProcessor.УправляющиеКоманды.Form.Форма</defaultForm>
+  <forms uuid="f9f1a8bf-74f0-42dc-8cb6-13071e537922">
+    <name>Форма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <commands uuid="d9b2c461-e6c9-4b72-844f-525e3882ada1">
+    <name>УправляющиеКоманды</name>
+    <synonym>
+      <key>ru</key>
+      <value>Управляющие команды</value>
+    </synonym>
+    <group>NavigationPanelImportant</group>
+    <commandParameterType/>
+    <representation>Auto</representation>
+  </commands>
+</mdclass:DataProcessor>

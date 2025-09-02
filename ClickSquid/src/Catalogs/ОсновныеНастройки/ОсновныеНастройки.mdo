@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="5a9ac7e4-9300-4739-bdfe-aa3398725559">
+  <producedTypes>
+    <objectType typeId="f2a6998a-9ca1-4e5f-9160-23198afbbacb" valueTypeId="e75b075f-4d0f-4734-b69b-69f21db395eb"/>
+    <refType typeId="a5e3bb06-4bf4-4065-8323-d41028450bc7" valueTypeId="e7f185de-f6a3-439f-813b-9a673dcfb9e4"/>
+    <selectionType typeId="42729a9e-0152-45fe-b31e-558dfb3acc6e" valueTypeId="2256d027-2f3b-42b9-8995-3f29ac31d67f"/>
+    <listType typeId="4152c8f5-b2e4-4e9c-bfba-660b0acd84fb" valueTypeId="0bdca6ad-91ec-4b1b-95e4-d3846bb659d9"/>
+    <managerType typeId="02d0ee3c-88ed-4d21-b540-f51117fd76c8" valueTypeId="f5ffda46-c1f5-4858-817d-b521f99b94ea"/>
+  </producedTypes>
+  <name>ОсновныеНастройки</name>
+  <synonym>
+    <key>ru</key>
+    <value>Основные настройки</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.ОсновныеНастройки.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.ОсновныеНастройки.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <defaultObjectForm>Catalog.ОсновныеНастройки.Form.ФормаЭлемента</defaultObjectForm>
+  <defaultListForm>Catalog.ОсновныеНастройки.Form.ФормаСписка</defaultListForm>
+  <attributes uuid="f08514c6-6a7d-40f6-9026-0fc8f3812321">
+    <name>Конфигурация</name>
+    <synonym>
+      <key>ru</key>
+      <value>Конфигурация</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <forms uuid="bc94fdda-eb8e-4c76-89d1-75bd6b92213a">
+    <name>ФормаЭлемента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма элемента</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="81d218be-0b63-49d0-82aa-5d9911cf6734">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:Catalog>

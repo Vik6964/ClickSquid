@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="91130b5c-ddf0-4cee-8a3e-0b3f44911428">
+  <producedTypes>
+    <objectType typeId="79d36843-d9b4-4d05-9510-19dd460bcd3d" valueTypeId="25f0b644-a213-4e0f-88dc-e2284b56ef19"/>
+    <managerType typeId="69918d88-a955-47e3-9017-42f9c8c9331c" valueTypeId="e877d556-1fae-492f-bedf-9d065f677d4d"/>
+  </producedTypes>
+  <name>ПоискЗапросовПоДомену</name>
+  <synonym>
+    <key>ru</key>
+    <value>Поиск запросов по домену</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>Report.ПоискЗапросовПоДомену.Form.ФормаОтчета</defaultForm>
+  <mainDataCompositionSchema>Report.ПоискЗапросовПоДомену.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <forms uuid="842e8c4f-6e2b-46fa-a342-38fd70030bc2">
+    <name>ФормаОтчета</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <templates uuid="de429460-0dfc-46a7-8e06-41df289aaae1">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+  <commands uuid="c9fb648f-324d-42ba-9232-b4ec0fd21ec0">
+    <name>ПоискЗапросовПоДомену</name>
+    <synonym>
+      <key>ru</key>
+      <value>Поиск запросов по домену</value>
+    </synonym>
+    <group>NavigationPanelOrdinary</group>
+    <commandParameterType/>
+    <representation>Auto</representation>
+  </commands>
+</mdclass:Report>

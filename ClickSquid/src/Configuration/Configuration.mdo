@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Configuration xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="96895fb1-5df5-4852-85af-5cd8090b0071">
+  <name>Конфигурация</name>
+  <containedObjects classId="9cd510cd-abfc-11d4-9434-004095e12fc7" objectId="57563168-5f59-489b-8e53-1a89df666ea3"/>
+  <containedObjects classId="9fcd25a0-4822-11d4-9414-008048da11f9" objectId="a930fc92-abc6-467d-9148-892c92a07515"/>
+  <containedObjects classId="e3687481-0a87-462c-a166-9f34594f9bba" objectId="b4b612f7-be75-43d9-8e11-29fb640eef34"/>
+  <containedObjects classId="9de14907-ec23-4a07-96f0-85521cb6b53b" objectId="b78777c0-5f12-4c52-beec-b1c47629b0dd"/>
+  <containedObjects classId="51f2d5d8-ea4d-4064-8892-82951750031e" objectId="c0ac3b34-4b5c-4d3d-8ddb-dd2e579c6dc7"/>
+  <containedObjects classId="e68182ea-4237-4383-967f-90c1e3370bc7" objectId="5388ee40-86a3-47df-acf2-6babcd936040"/>
+  <containedObjects classId="fb282519-d103-4dd3-bc12-cb271d631dfc" objectId="495b4efc-b3a5-41d9-adb8-0fa9b10ccf1d"/>
+  <configurationExtensionCompatibilityMode>8.3.26</configurationExtensionCompatibilityMode>
+  <defaultRunMode>ManagedApplication</defaultRunMode>
+  <usePurposes>PersonalComputer</usePurposes>
+  <scriptVariant>Russian</scriptVariant>
+  <usedMobileApplicationFunctionalities>
+    <functionality>
+      <use>true</use>
+    </functionality>
+    <functionality>
+      <functionality>OSBackup</functionality>
+      <use>true</use>
+    </functionality>
+  </usedMobileApplicationFunctionalities>
+  <defaultLanguage>Language.Русский</defaultLanguage>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <objectAutonumerationMode>NotAutoFree</objectAutonumerationMode>
+  <synchronousPlatformExtensionAndAddInCallUseMode>DontUse</synchronousPlatformExtensionAndAddInCallUseMode>
+  <compatibilityMode>8.3.22</compatibilityMode>
+  <languages uuid="6a26b109-d1de-4464-a1fe-db64806840f0">
+    <name>Русский</name>
+    <synonym>
+      <key>ru</key>
+      <value>Русский</value>
+    </synonym>
+    <languageCode>ru</languageCode>
+  </languages>
+  <subsystems>Subsystem.УправлениеДоступом</subsystems>
+  <subsystems>Subsystem.НастройкиПрокси</subsystems>
+  <subsystems>Subsystem.Отчёты</subsystems>
+  <commonPictures>CommonPicture.Пользователи</commonPictures>
+  <commonPictures>CommonPicture.Настройки</commonPictures>
+  <commonPictures>CommonPicture.Отчёты</commonPictures>
+  <commonPictures>CommonPicture.Доступ</commonPictures>
+  <roles>Role.Администратор</roles>
+  <roles>Role.АСУ</roles>
+  <commonModules>CommonModule.ОбщегоНазначения</commonModules>
+  <commonModules>CommonModule.ClickHouse</commonModules>
+  <constants>Constant.КонтрольРабочегоВремени</constants>
+  <commonForms>CommonForm.КонтрольРабочегоВремени</commonForms>
+  <catalogs>Catalog.Пользователи</catalogs>
+  <catalogs>Catalog.Отделы</catalogs>
+  <catalogs>Catalog.ОсновныеНастройки</catalogs>
+  <catalogs>Catalog.РазрешенныеСети</catalogs>
+  <catalogs>Catalog.ЧерныйСписокIP</catalogs>
+  <catalogs>Catalog.ЧерныйСписокДомены</catalogs>
+  <catalogs>Catalog.БелыйСписокДомены</catalogs>
+  <catalogs>Catalog.РабочееВремя</catalogs>
+  <catalogs>Catalog.ПользователиБезОграничений</catalogs>
+  <catalogs>Catalog.НеЛогироватьДомены</catalogs>
+  <reports>Report.АктивностьПользователя</reports>
+  <reports>Report.ИсторияЗапросовПользователя</reports>
+  <reports>Report.ПотреблениеТрафика</reports>
+  <reports>Report.РейтингиСайтов</reports>
+  <reports>Report.ПоискЗапросовПоДомену</reports>
+  <dataProcessors>DataProcessor.УправляющиеКоманды</dataProcessors>
+  <dataProcessors>DataProcessor.ЗагрузкаДанныхИзТабличногоДокумента_УФ</dataProcessors>
+</mdclass:Configuration>

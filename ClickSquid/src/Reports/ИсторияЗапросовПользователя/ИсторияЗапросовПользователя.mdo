@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="893b5bc5-f60b-4f4e-aead-c1dc24e0495b">
+  <producedTypes>
+    <objectType typeId="e94f2a29-4950-4f8c-bbc3-3a1b809360da" valueTypeId="4383ca45-8fbe-4c7b-80b8-74e68eaf7390"/>
+    <managerType typeId="05df4a95-f840-4430-a47c-6b88fd73ef93" valueTypeId="7e4641eb-e1e2-42c3-a704-a8fd172da0fd"/>
+  </producedTypes>
+  <name>ИсторияЗапросовПользователя</name>
+  <synonym>
+    <key>ru</key>
+    <value>История запросов пользователя</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>Report.ИсторияЗапросовПользователя.Form.ФормаОтчета</defaultForm>
+  <mainDataCompositionSchema>Report.ИсторияЗапросовПользователя.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <forms uuid="b820cdc4-0b6e-421e-a3ab-eb4f973aa5fc">
+    <name>ФормаОтчета</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <templates uuid="cd4acd7d-96e9-434b-840c-07069a10669e">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+  <commands uuid="b2a4c610-c7e3-4303-84bc-43f999817e41">
+    <name>ИсторияЗапросовПользователя</name>
+    <synonym>
+      <key>ru</key>
+      <value>История запросов пользователя</value>
+    </synonym>
+    <group>NavigationPanelOrdinary</group>
+    <commandParameterType/>
+    <representation>Auto</representation>
+  </commands>
+</mdclass:Report>

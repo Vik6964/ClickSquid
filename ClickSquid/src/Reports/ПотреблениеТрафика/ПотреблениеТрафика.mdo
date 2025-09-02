@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="669b608c-fe74-4943-a7c4-29e46dce0a0c">
+  <producedTypes>
+    <objectType typeId="34b9b4d1-f816-4017-8e97-85c933c0eabd" valueTypeId="bfcb805e-e846-4808-80b2-d2a47a137c47"/>
+    <managerType typeId="a467ca43-f746-4657-af9a-2ca09228828b" valueTypeId="0428fd05-11ec-4abd-b14c-8422b428c484"/>
+  </producedTypes>
+  <name>ПотреблениеТрафика</name>
+  <synonym>
+    <key>ru</key>
+    <value>Потребление трафика</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>Report.ПотреблениеТрафика.Form.ФормаОтчета</defaultForm>
+  <mainDataCompositionSchema>Report.ПотреблениеТрафика.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <forms uuid="a35ff21a-cc5c-4350-9114-da9e257b1ee7">
+    <name>ФормаОтчета</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <templates uuid="17d39dcd-e99b-4781-b276-5368c51f6fdf">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+  <commands uuid="28e81d26-7a77-4fa4-90a7-d05cb8ab1b9d">
+    <name>ПотреблениеТрафика</name>
+    <synonym>
+      <key>ru</key>
+      <value>Потребление трафика</value>
+    </synonym>
+    <group>NavigationPanelOrdinary</group>
+    <commandParameterType/>
+    <representation>Auto</representation>
+  </commands>
+</mdclass:Report>

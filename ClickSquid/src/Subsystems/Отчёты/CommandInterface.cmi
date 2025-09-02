@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cmi:CommandInterface xmlns:cmi="http://g5.1c.ru/v8/dt/cmi">
+  <commandsOrder>
+    <orderFragments>
+      <group>NavigationPanelOrdinary</group>
+      <commands>Report.ПотреблениеТрафика.Command.ПотреблениеТрафика</commands>
+      <commands>Report.РейтингиСайтов.Command.РейтингиСайтов</commands>
+      <commands>Report.АктивностьПользователя.Command.АктивностьПользователя</commands>
+      <commands>Report.ИсторияЗапросовПользователя.Command.ИсторияЗапросовПользователя</commands>
+    </orderFragments>
+    <orderFragments>
+      <group>ActionsPanelReports</group>
+      <commands>Report.ПотреблениеТрафика.StandardCommand.Open</commands>
+      <commands>Report.РейтингиСайтов.StandardCommand.Open</commands>
+      <commands>Report.АктивностьПользователя.StandardCommand.Open</commands>
+      <commands>Report.ИсторияЗапросовПользователя.StandardCommand.Open</commands>
+    </orderFragments>
+  </commandsOrder>
+</cmi:CommandInterface>

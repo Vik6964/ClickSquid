@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="572bfcb8-5293-46d1-9041-d1745dcff8b5">
+  <producedTypes>
+    <objectType typeId="c1b660e1-9294-4ef4-88f1-41285bb1c033" valueTypeId="bd7263b0-a7b5-4f3a-b79b-e79785ddbda2"/>
+    <managerType typeId="c6420221-8852-465e-8c8c-48001ceec959" valueTypeId="cef6c248-1a05-473a-bcbf-f7b75ee8c2b8"/>
+  </producedTypes>
+  <name>РейтингиСайтов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Рейтинги сайтов</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>Report.РейтингиСайтов.Form.ФормаОтчета</defaultForm>
+  <mainDataCompositionSchema>Report.РейтингиСайтов.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <forms uuid="6ad451ef-1c56-4791-a40a-c66336ed0f21">
+    <name>ФормаОтчета</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <templates uuid="895e4596-dda8-4c07-8af0-b5265f19e892">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+  <commands uuid="d87b8a19-d6f3-415a-8262-1270188be918">
+    <name>РейтингиСайтов</name>
+    <synonym>
+      <key>ru</key>
+      <value>Рейтинги сайтов</value>
+    </synonym>
+    <group>NavigationPanelOrdinary</group>
+    <commandParameterType/>
+    <representation>Auto</representation>
+  </commands>
+</mdclass:Report>

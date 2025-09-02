@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="5361c7f1-16e8-4e50-a4c2-b776b7586902">
+  <producedTypes>
+    <managerType typeId="65732837-e7b6-4f71-a066-5ecf8296eeb3" valueTypeId="96b34722-62ca-4c11-a700-9ad1269c36ca"/>
+    <valueManagerType typeId="42251f0e-1977-42f8-83ed-dc595f19df8d" valueTypeId="8c535ae7-e3fd-4121-9354-5cd06d23ac8f"/>
+    <valueKeyType typeId="2ea322fa-01d7-44cc-b536-616e50884e76" valueTypeId="aa25a762-a397-4ecc-b54b-fdbf6da78a7b"/>
+  </producedTypes>
+  <name>КонтрольРабочегоВремени</name>
+  <synonym>
+    <key>ru</key>
+    <value>Контроль рабочего времени</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>CommonForm.КонтрольРабочегоВремени</defaultForm>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

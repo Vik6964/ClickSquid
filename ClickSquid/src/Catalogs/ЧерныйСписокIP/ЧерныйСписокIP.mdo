@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="4763dae8-fc33-4b81-9711-1f182318ddb0">
+  <producedTypes>
+    <objectType typeId="20fbcf5a-bc11-4b2e-8a5b-ca090d74b472" valueTypeId="92e4933a-9ee4-4828-bbc0-a53b76c545e9"/>
+    <refType typeId="c59f7bab-deb4-4acf-97a8-5f6625df7ed5" valueTypeId="c83334c0-41c3-4738-9750-de3337c680b2"/>
+    <selectionType typeId="39543d5d-16dc-4ac8-8101-8f2eb4eaf3b9" valueTypeId="67ddabb1-72d2-4ced-a3e4-3563e1109899"/>
+    <listType typeId="24bbec97-3fc6-4c71-b2c6-a064417c2b22" valueTypeId="6ac3f04b-9511-4735-87f4-79d14ee81ca3"/>
+    <managerType typeId="8e79d836-c49b-48c7-afb7-905f8950d166" valueTypeId="29c491b1-71ec-460f-a131-a3bcd322f0b7"/>
+  </producedTypes>
+  <name>ЧерныйСписокIP</name>
+  <synonym>
+    <key>ru</key>
+    <value>Черный список IP</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.ЧерныйСписокIP.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.ЧерныйСписокIP.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>50</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <defaultObjectForm>Catalog.ЧерныйСписокIP.Form.ФормаЭлемента</defaultObjectForm>
+  <defaultListForm>Catalog.ЧерныйСписокIP.Form.ФормаСписка</defaultListForm>
+  <attributes uuid="69ab7b17-937f-44f1-a4d3-c5bb6b35a99e">
+    <name>Конфигурация</name>
+    <synonym>
+      <key>ru</key>
+      <value>Конфигурация</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>15</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fillValue xsi:type="core:StringValue">
+      <value></value>
+    </fillValue>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <forms uuid="d2996bc1-6838-4137-9078-30d69d395fff">
+    <name>ФормаЭлемента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма элемента</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="d53ab2c5-e2dd-4f50-89c1-b4a3b5418259">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:Catalog>

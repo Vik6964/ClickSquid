@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="3f311f10-6f68-483c-82a5-7bf8d19a2686">
+  <producedTypes>
+    <objectType typeId="33a2a4c3-cbce-4726-a518-b0ae1cad1a2b" valueTypeId="bf36d1dc-2d67-44da-a6df-7b8818e6eeb8"/>
+    <refType typeId="2ff2f7b4-19f3-41fc-862e-4dc341f16ff8" valueTypeId="974b1e95-0ec0-4194-a9cc-450f063ad538"/>
+    <selectionType typeId="e2cdf2c2-c2cc-4f0d-88f3-9c6f2799f48b" valueTypeId="cb98b188-712c-4068-9ba2-dbc60a58225d"/>
+    <listType typeId="faa48951-925c-43cd-ba51-0e337020ac2a" valueTypeId="18696b95-8d2d-435e-8cc7-6c951ce4cc23"/>
+    <managerType typeId="6881f9d7-de54-4cfa-b6b9-6a0e51d6ce21" valueTypeId="d547217f-5633-473b-96a9-b9637df27e45"/>
+  </producedTypes>
+  <name>Отделы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Отделы</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.Отделы.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.Отделы.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>50</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <defaultObjectForm>Catalog.Отделы.Form.ФормаЭлемента</defaultObjectForm>
+  <defaultListForm>Catalog.Отделы.Form.ФормаСписка</defaultListForm>
+  <forms uuid="b1a52130-cca7-46c7-8023-e744a84b98a8">
+    <name>ФормаЭлемента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма элемента</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="7af87df8-f468-41cb-8eb5-516317e81a7d">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:Catalog>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="7a2d31a1-516e-4ece-b9a2-9fb6c4320277">
+  <producedTypes>
+    <objectType typeId="43b54d26-65d3-4a12-a5c8-d48f73e8857f" valueTypeId="9dcb834b-a7ae-4097-9826-1a8501149433"/>
+    <managerType typeId="86f94aa4-54ea-4605-9af7-60b0331ec334" valueTypeId="05b8d593-bad1-4f39-b298-9d57bab42d06"/>
+  </producedTypes>
+  <name>АктивностьПользователя</name>
+  <synonym>
+    <key>ru</key>
+    <value>Активность пользователя</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>Report.АктивностьПользователя.Form.ФормаОтчета</defaultForm>
+  <mainDataCompositionSchema>Report.АктивностьПользователя.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <forms uuid="a73789d6-dc55-486f-b0a3-adc95048b289">
+    <name>ФормаОтчета</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <templates uuid="76626355-8435-4361-b574-e242d9e33143">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+  <commands uuid="3a04ac8f-2620-4f45-99b1-9ad5c1a63ccf">
+    <name>АктивностьПользователя</name>
+    <synonym>
+      <key>ru</key>
+      <value>Активность пользователя</value>
+    </synonym>
+    <group>NavigationPanelOrdinary</group>
+    <commandParameterType/>
+    <representation>Auto</representation>
+  </commands>
+</mdclass:Report>
